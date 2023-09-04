@@ -4,6 +4,7 @@ DB:
 
 * SQLite
 * Redis
+* Any no-SQL DB is preferable
 
 Back: 
 

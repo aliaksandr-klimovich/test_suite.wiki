@@ -24,12 +24,13 @@ Project:
 - Can contain suite(s).
 - Can contain test(s) without any suite. (need?)
 - Contains test template configuration: fields visibility.
+- Contains test result configuration: fields visibility.
 
 Test (case):
 
 - Contains test to run, e.g. its attributes, description, steps, expected outcome, etc.
 - Independent item, even from project.
-- Has custom attributes. Their variety is independent, but visibility is configured by project. Aka description, steps, expected outcome, tags, type, status, etc.
+- Has custom attributes. Their variety is independent, but visibility is configured by the project. Aka description, steps, expected outcome, tags, type, status, etc.
 - Obligatory attribute(s) (cannot be removed): test ID.
 - Shall not contain run attributes like lib. version, env. version, etc.
 - May have hidden attributes: _projects, _suites

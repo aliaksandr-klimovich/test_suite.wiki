@@ -2,9 +2,10 @@
 
 DB:
 
-* SQLite
-* Redis
-* Any no-SQL DB is preferable
+1. SQLite
+2. Redis, Cassandra, Neo4j
+
+Any no-SQL DB is preferable (2)
 
 Back: 
 
